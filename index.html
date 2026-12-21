@@ -1,17 +1,37 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ahmed Roshdy | Personal Website</title>
+    <title>Ahmed Roshdy | Biography</title>
 
-    <meta name="description" content="The official personal website of Ahmed Roshdy. Learn about his background, interests, music, and experiences.">
+    <meta name="description" content="Ahmed Roshdy is a Canadian student interested in music, piano, technology, and media.">
     <meta name="author" content="Ahmed Roshdy">
     <meta name="theme-color" content="#080d19">
 
     <link rel="canonical" href="https://coderdemha.github.io/">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ahmed Roshdy",
+      "url": "https://coderdemha.github.io/",
+      "homeLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Belleville",
+          "addressRegion": "Ontario",
+          "addressCountry": "CA"
+        }
+      },
+      "description": "A Canadian student interested in music, piano, technology, and media."
+    }
+    </script>
 
     <style>
         * {
@@ -199,7 +219,7 @@
             <div>
                 <a href="#about">About</a>
                 <a href="#interests">Interests</a>
-                <a href="about.html">More About Me</a>
+                <a href="about.html">Biography</a>
             </div>
         </nav>
     </div>
@@ -210,7 +230,7 @@
     <div class="container">
         <div class="hero">
 
-            <div class="tag">WELCOME TO MY WEBSITE</div>
+            <div class="tag">BIOGRAPHICAL PROFILE</div>
 
             <h1>
                 Ahmed<br>
@@ -218,9 +238,9 @@
             </h1>
 
             <p>
-                Technology enthusiast, musician, and lifelong learner.
-                Exploring ideas, developing new skills, and discovering
-                what's possible.
+                Student, musician, and technology enthusiast.
+                Exploring ideas, developing new skills, and
+                discovering what's possible.
             </p>
 
             <a href="#about" class="button">
@@ -233,17 +253,17 @@
     <section id="about">
         <div class="container">
 
-            <h2>About Me</h2>
+            <h2>About</h2>
 
             <p class="section-description">
-                I'm Ahmed Roshdy, a student with interests in technology,
-                music, electronics, and engineering. I enjoy learning
-                new things, challenging myself, and exploring different
-                areas of knowledge.
+                Ahmed Roshdy is a student with interests in
+                technology and music. He enjoys learning new
+                things, challenging himself, and exploring
+                different areas of knowledge.
             </p>
 
             <a href="about.html" class="button">
-                Read More About Me →
+                Read Biography →
             </a>
 
         </div>
@@ -252,11 +272,11 @@
     <section id="interests">
         <div class="container">
 
-            <h2>My Interests</h2>
+            <h2>Interests</h2>
 
             <p class="section-description">
-                Some of the subjects and activities that inspire
-                my curiosity and creativity.
+                Subjects and activities that inspire
+                curiosity and creativity.
             </p>
 
             <div class="interests">
@@ -293,7 +313,7 @@
 </main>
 
 <footer>
-    © <span id="year"></span> Ahmed Roshdy. All rights reserved.
+    © <span id="year"></span> Ahmed Roshdy.
 </footer>
 
 <script>
