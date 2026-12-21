@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Ahmed Roshdy</title>
+    <meta name="description" content="Learn more about Ahmed Roshdy, his interests in technology, electronics, music, and engineering.">
+    <link rel="canonical" href="https://coderdemha.github.io/about.html">
+
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background: #080d19;
+            color: #f1f5f9;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.8;
+        }
+
+        .container { width: min(850px, 90%); margin: auto; }
+
+        header {
+            padding: 22px 0;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        a { color: #60a5fa; text-decoration: none; }
+
+        .logo { font-size: 21px; font-weight: 800; }
+
+        main { padding: 90px 0; }
+
+        .tag {
+            color: #60a5fa;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        h1 { font-size: clamp(38px, 7vw, 65px); line-height: 1.2; margin: 18px 0 30px; }
+
+        h1 span { color: #60a5fa; }
+
+        h2 { font-size: 25px; margin: 40px 0 12px; }
+
+        p { color: #94a3b8; margin-bottom: 18px; }
+
+        footer {
+            border-top: 1px solid #1e293b;
+            padding: 25px;
+            text-align: center;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <a class="logo" href="index.html">AR.</a>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+
+        <div class="tag">GET TO KNOW ME</div>
+
+        <h1>About <span>Ahmed Roshdy.</span></h1>
+
+        <p>
+            Welcome to my personal website. I'm Ahmed Roshdy,
+            a student interested in technology, music, electronics,
+            and engineering.
+        </p>
+
+        <h2>Technology & Engineering</h2>
+
+        <p>
+            I enjoy experimenting with electronics, programming,
+            artificial intelligence, and microcontrollers.
+            I particularly enjoy turning ideas into practical
+            projects and learning how things work.
+        </p>
+
+        <h2>Music</h2>
+
+        <p>
+            Music is another important interest of mine.
+            I enjoy playing piano, exploring musical theory,
+            and performing as part of musical ensembles.
+        </p>
+
+        <h2>Learning & Exploration</h2>
+
+        <p>
+            I'm always interested in discovering new subjects,
+            developing practical skills, and challenging myself
+            with projects that help me grow.
+        </p>
+
+        <p>
+            This website is where I share selected projects,
+            interests, and accomplishments as I continue learning.
+        </p>
+
+        <p><a href="index.html">← Back to homepage</a></p>
+
+    </div>
+</main>
+
+<footer>
+    © <span id="year"></span> Ahmed Roshdy
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
